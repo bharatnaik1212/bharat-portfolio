@@ -40,6 +40,12 @@ html {
     scroll-behavior: smooth;
 }
 
+html,
+body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
 body {
     background: var(--bg);
     color: var(--text);
@@ -142,6 +148,16 @@ ul {
     transform: translate(-50%, -50%);
     transition: .12s;
     z-index: 99998;
+}
+
+@media (max-width: 991px) {
+    .cursor,
+    .cursor2 {
+        display: none !important;
+    }
+    * {
+        cursor: auto !important;
+    }
 }
 
 
@@ -1640,4 +1656,17 @@ PLUGIN SECTION
     font-size: 14px;
     font-weight: 700;
     letter-spacing: 1px;
+}
+
+justify-content: center;
+font-size: 14px;
+font-weight: 700;
+letter-spacing: 1px;
+
+}
+justify-content: center;
+font-size: 14px;
+font-weight: 700;
+letter-spacing: 1px;
+
 }
