@@ -1501,3 +1501,143 @@ RESPONSIVE
         opacity: 1;
     }
 }
+
+
+/*==============================
+PLUGIN SECTION
+==============================*/
+
+.plugins-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+    gap: 35px;
+    margin-top: 50px;
+}
+
+.plugin-card {
+    background: var(--card);
+    border-radius: 28px;
+    padding: 35px;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(255, 255, 255, .5);
+    transition: .35s;
+    display: flex;
+    flex-direction: column;
+}
+
+.plugin-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+}
+
+.plugin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.plugin-icon {
+    width: 75px;
+    height: 75px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 34px;
+}
+
+.plugin-icon.pro {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.plugin-badge {
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.plugin-badge.free {
+    background: #16a34a;
+}
+
+.plugin-badge.pro {
+    background: #f59e0b;
+}
+
+.plugin-card h3 {
+    font-size: 28px;
+    color: var(--brand-dark);
+    margin-bottom: 18px;
+}
+
+.plugin-card p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.plugin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.plugin-stats div {
+    background: #fff;
+    border-radius: 18px;
+    padding: 18px;
+    text-align: center;
+    border: 1px solid var(--line);
+}
+
+.plugin-stats h4 {
+    color: var(--brand);
+    font-size: 22px;
+}
+
+.plugin-stats p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.plugin-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: auto;
+}
+
+.plugin-buttons .btn {
+    flex: 1;
+    text-align: center;
+}
+
+@media(max-width:768px) {
+    .plugins-grid {
+        grid-template-columns: 1fr;
+    }
+    .plugin-card {
+        padding: 28px;
+    }
+    .plugin-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .plugin-buttons {
+        flex-direction: column;
+    }
+}
+
+.free-badge {
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
